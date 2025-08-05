@@ -25,15 +25,15 @@ public class DataTableStepDefs {
         System.out.println("USERNAME = " + customers.get(1).get("username"));
         System.out.println("PASSWORD = " + customers.get(1).get("password"));
     }
-//    @DataTableType
-//    public Customer customerEntry(List<String> entry){
-//        return new Customer(entry.get(0), entry.get(1));
-//    }
-//
-//    @Given("my credentials")
-//    public void myCredentials(Customer customer){
-//        System.out.println("USERNAME = " + customer.getUsername());
-//        System.out.println("PASSWORD = " + customer.getPassword());
-//    }
+    @DataTableType
+    public Customer customerEntry(List<String> entry){
+        return new Customer(entry.get(0), entry.get(1));
+    }
+
+    @Given("my credentials")
+    public void myCredentials(Customer customer){
+        System.out.println("USERNAME = " + customer.getUsername());
+        System.out.println("PASSWORD = " + customer.getPassword());
+    }
 }
 

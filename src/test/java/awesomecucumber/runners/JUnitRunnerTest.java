@@ -1,4 +1,4 @@
-package awesomecucumber.runners;
+/* package awesomecucumber.runners;
 
 import io.cucumber.junit.Cucumber;
 import io.cucumber.junit.CucumberOptions;
@@ -29,4 +29,4 @@ import static io.cucumber.junit.CucumberOptions.SnippetType.CAMELCASE;
     public static void afterClass(){
         System.out.println("\nIN After CLASS\n");
     };
-}
+}*/

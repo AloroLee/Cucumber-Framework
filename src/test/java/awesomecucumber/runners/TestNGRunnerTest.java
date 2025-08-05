@@ -1,4 +1,4 @@
-/*
+
 package awesomecucumber.runners;
 
 import io.cucumber.testng.AbstractTestNGCucumberTests;
@@ -31,4 +31,3 @@ public class TestNGRunnerTest extends AbstractTestNGCucumberTests {
     }
 }
 
- */
